@@ -85,4 +85,4 @@ cd SIPENA
 
 ---
 
-README.md ini dihasilkan secara otomatis oleh [README.MD Generator](https://github.com/emRival) — dibuat dengan ❤️ oleh [emRival](https://github.com/emRival)
+
